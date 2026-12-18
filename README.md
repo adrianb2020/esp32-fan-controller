@@ -3,6 +3,13 @@
 This project can control up to six 6-8 fans via ESPhome and Home Assistant  
 If no Home Assistant is used, a web_server needs to be declared in ESPhome configuration
 
+## Included files
+
+- ESPhome configuration yaml file
+- Home Assistant yaml automation file
+- PCB for reference
+- Schematic in svg file format
+
 ## Features
 
 - 3 connectors for external DS18B20+ temperature sensors
