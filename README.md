@@ -43,7 +43,7 @@ https://www.tme.com/
 | R5 R6 | 1k 0.25W 1206 | Yageo |
 | R18 R19 | 2k2 0.25W 1206 | Yageo |
 | R4 | 10k 0.25W 1206 | Yageo |
-| J1 J2 | S4B-EH / EHR-4 / SEH-001T-P0.6 | JST
+| J1 J2 | S4B-EH 2.5mm 1x4 / EHR-4 housing / SEH-001T-P0.6 pin | JST
 | J7 | 2.54mm 2x4 male pin header | Connfly |
 | J10 | 2.54mm 1x4 male pin header | Connfly |
 | J14 J15 J16 | 2.54mm 1x3 male pin header | Connfly |
