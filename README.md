@@ -29,7 +29,6 @@ https://www.tme.com/
 
 | Reference | Component | Manufacturer |
 |:---|:---|:---|
-| U1 | ESP32 DevKit V1 | Generic |
 | U2 U3 | SN74AHCT125DR Quadruple Bus Buffer SO14 | Texas Instruments |
 | U4 | MOCD207R2M 2ch Optocoupler | Onsemi |
 | C1 C2 C4 | GCJ188R71E104KA12D MLCC 1206 0.1uf 25V | Murata |
@@ -54,6 +53,7 @@ https://www.aliexpress.com
 
 | Reference | Component | Manufacturer |
 |:---|:---|:---|
+| U1 | ESP32 DevKit V1 | Generic |
 | J3 J4 J5 J6 J8 J9 | KF2510 3+1P KK254 Style | Generic |
 
 
