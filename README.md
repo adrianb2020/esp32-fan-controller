@@ -16,6 +16,11 @@ If no Home Assistant is used, a web_server needs to be declared in ESPhome confi
 - 1 connector for an I2C temperature sensor
 - included Power State/Switch via MOCD207R2M optocoupler (reads computer state via power LED and can be turned on/off)  
 
+## IMPORTANT !!!!!!!
+
+- In the automation files find $\color{green}{\textsf{temp: "{{ states('sensor.TEMP_NAME') | float(0) }}"}}$ and replace float(0) with float(100)
+- In the event the sensor is unavailable the fan will go full 100% not 0% and cause overheating
+
 ### 🎬 Watch the YouTube video 👇
 
 [![Watch the video](thumbnail.png)](https://youtu.be/DUz9HqbQou8)
