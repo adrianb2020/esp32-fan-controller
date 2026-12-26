@@ -32,7 +32,7 @@ trigger:
 
 variables:
   # Read current CPU temperature
-  temp: "{{ states('sensor.TEMP_NAME') | float(0) }}"
+  temp: "{{ states('sensor.TEMP_NAME') | float(100) }}"
   
   # Step-based PWM mapping
   cpu_target_pwm: >
