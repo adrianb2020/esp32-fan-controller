@@ -18,13 +18,13 @@ If no Home Assistant is used, a web_server needs to be declared in ESPhome confi
 
 ## IMPORTANT !!!!!!!
 
-- In the automation files find
+In the automation files find:
 ```
 variables:
   # Read current CPU temperature
   temp: "{{ states('sensor.TEMP_NAME') | float(100) }}"
 ```
-- In the event the sensor is unavailable the fan will go full 100% not 0% and cause overheating
+In the event the sensor is unavailable the fan will go full 100% not 0% and cause overheating
 
 ### 🎬 Watch the YouTube video 👇
 
