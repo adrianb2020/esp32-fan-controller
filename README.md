@@ -18,7 +18,7 @@ If no Home Assistant is used, a web_server needs to be declared in ESPhome confi
 
 ## IMPORTANT !!!!!!!
 
-- In the automation files find $\color{green}{\textsf{ temp: "{{ states('sensor.TEMP_NAME') | float(0) }}" }}$ and replace float(0) with float(100)
+- In the automation files find "{{ states('sensor.TEMP_NAME') | float(0) }}" and replace float(0) with float(100)
 - In the event the sensor is unavailable the fan will go full 100% not 0% and cause overheating
 
 ### 🎬 Watch the YouTube video 👇
