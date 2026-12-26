@@ -18,7 +18,7 @@ If no Home Assistant is used, a web_server needs to be declared in ESPhome confi
 
 ## IMPORTANT !!!!!!!
 
-In the automation files find:
+In the automation file find:
 ```
 variables:
   # Read current CPU temperature
